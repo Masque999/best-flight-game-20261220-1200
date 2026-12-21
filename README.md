@@ -1,7 +1,9 @@
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/Masque999/best-flight-game-20261220-1200/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/Masque999/best-flight-game-20261220-1200/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
 # Sky Courier — Ring Run over Gullhaven
 
-![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)
-![make.fun entry](https://make.fun/badge/best-flight-game-20261220-1200/Masque999/best-flight-game-20261220-1200.svg)
 
 An original browser flight game. You are the Gullhaven mail courier:
 take off northbound from runway 36, thread eight glowing rings over the
