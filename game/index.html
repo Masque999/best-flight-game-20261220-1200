@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky Courier — Ring Run over Gullhaven</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b1c2c; overflow: hidden; }
+  body { display: grid; place-items: center; font-family: "Segoe UI", system-ui, sans-serif; }
+  #wrap { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+  canvas#sky { width: 100%; height: 100%; display: block; background: #79b5d9; }
+  #hint {
+    position: absolute; left: 50%; bottom: 1.2%; transform: translateX(-50%);
+    color: #eaf6ff; background: rgba(8, 28, 44, .55); border: 1px solid rgba(160, 220, 255, .35);
+    border-radius: 999px; padding: .32em 1em; font-size: clamp(10px, 1.35vw, 15px);
+    letter-spacing: .02em; white-space: nowrap; pointer-events: none;
+  }
+  #hint b { color: #ffd76a; font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="sky" width="1280" height="720"></canvas>
+  <div id="hint"><b>W/S</b> pitch &nbsp;<b>A/D</b> bank &nbsp;<b>Shift/Ctrl</b> throttle &nbsp;<b>Mouse</b> steer &nbsp;<b>G</b> gear &nbsp;<b>F</b> flaps &nbsp;<b>C</b> camera &nbsp;<b>P</b> pause</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
